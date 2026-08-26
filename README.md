@@ -1,3 +1,5 @@
+
+
 # ACM Helper - ACM 训练助手
 
 [![Stars](https://img.shields.io/github/stars/Suzakudry/astrbot-plugin-acm-helper?style=flat-square&label=Stars)](https://github.com/Suzakudry/astrbot-plugin-acm-helper)
@@ -34,16 +36,6 @@
 
 
 
-
-
-
-
-
-
-
-
-
-
 ---
 
 ## 🛠️ 配置指南
@@ -69,7 +61,7 @@
 
 ### 3. 在 AstrBot 中配置
 
-进入 AstrBot 主后台 -> 设置 -> 插件设置 -> `acm_helper`，填写以下配置项：
+进入 AstrBot 主后台 -> 设置 -> 插件设置 -> `astrbot_plugin_acm_helper`，填写以下配置项：
 
 *   `luogu_cookie` (推荐): 填入上一步获取的洛谷 Cookie。
 *   `luogu_csrf_token` (推荐): 填入上一步获取的洛谷 CSRF Token。
